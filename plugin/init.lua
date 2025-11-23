@@ -1,0 +1,1 @@
+require("texwatch").setup()
