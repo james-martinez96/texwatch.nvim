@@ -19,7 +19,7 @@ Minimal Neovim plugin for hot-reloading LaTeX documents with Zathura
 
 ```lua
 {
-    "name/texhotreload.nvim",
+    "james-martinez96/texwatch.nvim",
     config = true
 }
 ```
